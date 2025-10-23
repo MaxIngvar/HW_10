@@ -1,0 +1,47 @@
+    1  git config --global user.name "Maxym Davydov"
+    2  git config --global user.email maximdavidovy@gmail.com
+    3  git clone https://github.com/MaxIngvar/HW_10.git
+    4  git status
+    5  cd HW_10
+    6  git status
+    7  echo $BASH_VERSION
+    8  [200~
+    9  tape _completion_loader
+   10  source /user/share/bash-completion/bash_completion
+   11  cat
+   12  touch text_ignor.txt
+   13  nano .gitignore
+   14  git status
+   15  git add
+   16  git add .
+   17  git status
+   18* 
+
+   19  git commit -m "Додав text_ignore у .gitignore"
+   20  git log
+   21  git status
+   22  touch main_test.txt
+   23  git add.
+   24  git add .
+   25  git status
+   26  git commit -m "Створив файл main_test.txt"
+   27  git checkout -b develop
+   28  git checkout develop
+   29  git branch
+   30  touch develop_test.txt
+   31  git add . develop_test.txt
+   32  git status
+   33  getblog
+   34  get log
+   35  git log
+   36  git commit -m "Створив файл develop_test.txt"
+   37  nano develop_test.txt
+   38  git status
+   39  git add develop_test.txt
+   40  git commit -m "Внесено зміни"
+   41  git status
+   42  git checkout main
+   43  git status
+   44  git merge develop
+   45  git log
+   46  history > command_list.csv
